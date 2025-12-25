@@ -1,0 +1,523 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "meta": {
+    "name": "Starfield Dark Hero Design System",
+    "intent": "Encode the screenshot’s visual language as reusable design tokens + component guidelines so an AI can reproduce the look consistently.",
+    "styleKeywords": [
+      "cosmic minimalism",
+      "dark mode first",
+      "high-contrast typography",
+      "subtle gradients",
+      "quiet UI chrome",
+      "soft glow (sparingly)",
+      "space/starfield backdrop"
+    ],
+    "doNotDo": [
+      "Do not introduce bright saturated colors as large fills; keep accents rare and small.",
+      "Do not add heavy borders, hard drop-shadows, or skeuomorphic effects.",
+      "Do not use dense UI; preserve negative space and calm hierarchy.",
+      "Do not use multiple competing font families; keep to 1 UI family + optional display family."
+    ]
+  },
+  "designPrinciples": [
+    {
+      "name": "Hero typography is the brand",
+      "details": "The headline is the primary visual asset: very large, bold, clean, centered. Everything else is subordinate."
+    },
+    {
+      "name": "Space is a feature",
+      "details": "Generous margins and restrained component count create confidence. Prefer fewer elements with clearer hierarchy."
+    },
+    {
+      "name": "Depth without clutter",
+      "details": "Use a starfield + gradient wash for depth; keep foreground components flat and crisp."
+    },
+    {
+      "name": "Calm navigation",
+      "details": "Navigation is small, centered, and low-contrast compared to the hero. Hover/focus is subtle, never loud."
+    },
+    {
+      "name": "Accessibility by default",
+      "details": "Foreground text remains readable against the backdrop; focus rings are visible; motion is slow and optional."
+    }
+  ],
+  "layout": {
+    "appShell": {
+      "canvas": "Full-bleed background with starfield + gradient wash, foreground content layered above with z-index.",
+      "minHeight": "100vh",
+      "safeAreaPadding": {
+        "top": 24,
+        "right": 24,
+        "bottom": 24,
+        "left": 24
+      },
+      "maxContentWidth": 1200,
+      "alignment": {
+        "hero": "centered (both horizontally and visually centered vertically with a slight upward bias)",
+        "nav": "top center",
+        "badge": "top right"
+      }
+    },
+    "grid": {
+      "type": "12-column",
+      "gutter": 24,
+      "outerMargin": 24,
+      "breakpoints": {
+        "xs": 360,
+        "sm": 640,
+        "md": 768,
+        "lg": 1024,
+        "xl": 1280,
+        "xxl": 1440
+      },
+      "notes": "Even when using a grid, the hero should feel unconstrained and centered; use grid primarily for secondary sections."
+    }
+  },
+  "tokens": {
+    "color": {
+      "mode": "dark",
+      "palette": {
+        "black": "#05070C",
+        "ink": "#0A0F1E",
+        "navy": "#0B132A",
+        "slate": "#151B2E",
+        "fog": "#9AA3B2",
+        "mist": "#C9D0DD",
+        "white": "#F2F5FA",
+        "blueGlow": "#6EA8FF",
+        "violetWash": "#2B1B2C",
+        "crimsonWash": "#401428"
+      },
+      "semantic": {
+        "bg.base": "{color.palette.black}",
+        "bg.layer1": "{color.palette.ink}",
+        "bg.overlay": "rgba(0,0,0,0.45)",
+        "text.primary": "{color.palette.white}",
+        "text.secondary": "rgba(242,245,250,0.55)",
+        "text.muted": "rgba(242,245,250,0.40)",
+        "text.inverse": "{color.palette.black}",
+        "border.subtle": "rgba(242,245,250,0.10)",
+        "border.strong": "rgba(242,245,250,0.18)",
+        "focus.ring": "rgba(110,168,255,0.55)",
+        "accent.primary": "{color.palette.blueGlow}",
+        "accent.glow": "rgba(110,168,255,0.25)"
+      },
+      "gradients": {
+        "hero.wash": {
+          "type": "radial+linear composite",
+          "recommendedCSS": "radial-gradient(60% 60% at 35% 25%, rgba(110,168,255,0.20) 0%, rgba(110,168,255,0.00) 60%), radial-gradient(55% 55% at 70% 60%, rgba(64,20,40,0.22) 0%, rgba(64,20,40,0.00) 65%), linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(5,7,12,0.98) 55%, rgba(0,0,0,1.00) 100%)",
+          "usage": "Full-bleed page background behind starfield; keep it subtle and low-saturation."
+        }
+      }
+    },
+    "typography": {
+      "fontFamilies": {
+        "ui": "Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+        "display": "Space Grotesk, Inter, ui-sans-serif, system-ui, sans-serif",
+        "mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700,
+        "extraBold": 800
+      },
+      "letterSpacing": {
+        "tight": "-0.02em",
+        "normal": "0em",
+        "wide": "0.06em"
+      },
+      "typeScale": {
+        "displayXL": {
+          "fontFamily": "{typography.fontFamilies.display}",
+          "fontSize": 88,
+          "lineHeight": 0.95,
+          "weight": "{typography.weights.extraBold}",
+          "letterSpacing": "{typography.letterSpacing.tight}"
+        },
+        "displayL": {
+          "fontFamily": "{typography.fontFamilies.display}",
+          "fontSize": 72,
+          "lineHeight": 0.98,
+          "weight": "{typography.weights.extraBold}",
+          "letterSpacing": "{typography.letterSpacing.tight}"
+        },
+        "h1": {
+          "fontFamily": "{typography.fontFamilies.display}",
+          "fontSize": 56,
+          "lineHeight": 1.02,
+          "weight": "{typography.weights.bold}",
+          "letterSpacing": "{typography.letterSpacing.tight}"
+        },
+        "nav": {
+          "fontFamily": "{typography.fontFamilies.ui}",
+          "fontSize": 14,
+          "lineHeight": 1.4,
+          "weight": "{typography.weights.medium}",
+          "letterSpacing": "{typography.letterSpacing.normal}"
+        },
+        "body": {
+          "fontFamily": "{typography.fontFamilies.ui}",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "weight": "{typography.weights.regular}",
+          "letterSpacing": "{typography.letterSpacing.normal}"
+        },
+        "caption": {
+          "fontFamily": "{typography.fontFamilies.ui}",
+          "fontSize": 12,
+          "lineHeight": 1.4,
+          "weight": "{typography.weights.medium}",
+          "letterSpacing": "{typography.letterSpacing.wide}"
+        }
+      },
+      "textRendering": {
+        "smoothing": "antialiased",
+        "opticalSizing": "auto",
+        "hinting": "Prefer modern variable fonts; avoid overly geometric display fonts that feel 'techno'."
+      }
+    },
+    "spacing": {
+      "unit": 4,
+      "scale": {
+        "0": 0,
+        "1": 4,
+        "2": 8,
+        "3": 12,
+        "4": 16,
+        "5": 20,
+        "6": 24,
+        "8": 32,
+        "10": 40,
+        "12": 48,
+        "16": 64,
+        "20": 80,
+        "24": 96,
+        "32": 128
+      },
+      "rhythmRules": [
+        "Use 24/32/48/64px for macro spacing (sections, hero, layout).",
+        "Keep micro spacing (icon gaps, link spacing) at 8–12px.",
+        "Prefer large top/bottom breathing room; the screenshot’s vibe depends on emptiness."
+      ]
+    },
+    "radii": {
+      "none": 0,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "pill": 999
+    },
+    "elevation": {
+      "none": "none",
+      "soft": "0 10px 30px rgba(0,0,0,0.35)",
+      "glow": "0 0 0 1px rgba(242,245,250,0.10), 0 12px 40px rgba(0,0,0,0.45)"
+    },
+    "stroke": {
+      "hairline": 1,
+      "thin": 1,
+      "medium": 2
+    },
+    "motion": {
+      "durationMs": {
+        "fast": 120,
+        "base": 180,
+        "slow": 320,
+        "ambient": 1200
+      },
+      "easing": {
+        "standard": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "out": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "in": "cubic-bezier(0.7, 0, 0.84, 0)"
+      },
+      "rules": [
+        "Foreground UI uses quick, subtle transitions (opacity/transform 2–4px).",
+        "Background motion is ambient and slow (parallax drift, twinkle), always respect reduced motion."
+      ]
+    }
+  },
+  "imageryAndBackground": {
+    "starfield": {
+      "concept": "Sparse star points across the canvas with slight random size variance.",
+      "density": "low-to-medium (avoid noise)",
+      "sizesPx": [1, 2, 3],
+      "opacityRange": [0.35, 0.9],
+      "color": "mostly white with occasional cool tint (very rare)",
+      "twinkle": {
+        "enabled": true,
+        "subtlety": "very subtle opacity pulsation",
+        "durationMsRange": [900, 2400]
+      }
+    },
+    "vignette": {
+      "enabled": true,
+      "description": "A soft dark vignette around edges to keep focus centered on hero.",
+      "recommendedCSS": "radial-gradient(120% 120% at 50% 40%, rgba(0,0,0,0.00) 0%, rgba(0,0,0,0.35) 60%, rgba(0,0,0,0.75) 100%)"
+    }
+  },
+  "componentGuidelines": {
+    "global": {
+      "iconStyle": {
+        "strokeWidth": 2,
+        "cornerStyle": "rounded",
+        "fill": "none",
+        "color": "{tokens.color.semantic.text.primary}",
+        "notes": "Icons should feel precise and minimal. Avoid filled icons except for small marks."
+      },
+      "focus": {
+        "ring": "2px solid {tokens.color.semantic.focus.ring}",
+        "offset": 3,
+        "shape": "follow component radius",
+        "notes": "Focus rings must remain visible against the dark background. Do not remove outlines."
+      }
+    },
+    "AppBackground": {
+      "purpose": "Provides the signature 'space' atmosphere behind the content.",
+      "structure": [
+        "Layer 1: base solid dark",
+        "Layer 2: gradient wash",
+        "Layer 3: starfield (canvas or SVG)",
+        "Layer 4: vignette overlay"
+      ],
+      "constraints": [
+        "No foreground content belongs inside the background component; it should purely render visuals.",
+        "Ensure good performance; starfield should be lightweight."
+      ]
+    },
+    "TopNav": {
+      "placement": "Top center, aligned visually to page center (not left-aligned).",
+      "spacing": {
+        "topOffset": 24,
+        "itemGap": 24
+      },
+      "typography": "{tokens.typography.typeScale.nav}",
+      "colors": {
+        "default": "{tokens.color.semantic.text.secondary}",
+        "hover": "rgba(242,245,250,0.75)",
+        "active": "{tokens.color.semantic.text.primary}"
+      },
+      "interaction": {
+        "hover": "opacity increase + tiny upward shift (1–2px) optional",
+        "activeIndicator": "optional subtle underline or dot, not a bright bar",
+        "focus": "visible ring; do not rely only on opacity"
+      },
+      "notes": "The nav is intentionally understated relative to the hero."
+    },
+    "NavLink": {
+      "sizes": {
+        "default": {
+          "fontSize": 14,
+          "paddingY": 6,
+          "paddingX": 8
+        }
+      },
+      "states": {
+        "default": {
+          "color": "{tokens.color.semantic.text.secondary}"
+        },
+        "hover": {
+          "color": "rgba(242,245,250,0.75)"
+        },
+        "active": {
+          "color": "{tokens.color.semantic.text.primary}"
+        },
+        "disabled": {
+          "color": "rgba(242,245,250,0.25)"
+        }
+      }
+    },
+    "BrandBadge": {
+      "placement": "Top right, slightly inset from edges; functions as a quiet signature mark.",
+      "shape": "pill",
+      "radius": "{tokens.radii.pill}",
+      "padding": {
+        "y": 8,
+        "x": 14
+      },
+      "typography": {
+        "fontFamily": "{tokens.typography.fontFamilies.ui}",
+        "fontSize": 12,
+        "weight": "{tokens.typography.weights.semibold}",
+        "letterSpacing": "{tokens.typography.letterSpacing.wide}",
+        "transform": "uppercase"
+      },
+      "colors": {
+        "bg": "rgba(242,245,250,0.10)",
+        "border": "rgba(242,245,250,0.16)",
+        "text": "{tokens.color.semantic.text.primary}"
+      },
+      "effects": {
+        "backdropBlur": "8–14px if supported",
+        "shadow": "none or very soft"
+      },
+      "optionalSecondaryIcon": {
+        "description": "A small satellite/rocket glyph beneath or near the badge.",
+        "sizePx": 28,
+        "color": "{tokens.color.semantic.text.primary}",
+        "spacingTop": 10
+      }
+    },
+    "Hero": {
+      "alignment": "Centered",
+      "maxWidthPx": 980,
+      "verticalBias": "Slightly above exact center (feels cinematic).",
+      "spacing": {
+        "titleToSubtitle": 18,
+        "navToHero": 90
+      }
+    },
+    "HeroTitle": {
+      "typography": "{tokens.typography.typeScale.displayXL}",
+      "color": "{tokens.color.semantic.text.primary}",
+      "wrap": "Prefer intentional line breaks (2 lines) for rhythm.",
+      "lineBreakGuideline": "Break at semantic boundary to keep a balanced block. Example: 'FullStack BlockChain' / 'Developer'.",
+      "effects": {
+        "textShadow": "optional extremely subtle: 0 8px 40px rgba(0,0,0,0.55)",
+        "glow": "avoid; if used, keep < 8% opacity"
+      }
+    },
+    "HeroSubtitle": {
+      "typography": "{tokens.typography.typeScale.body}",
+      "color": "{tokens.color.semantic.text.muted}",
+      "maxWidthPx": 520,
+      "alignment": "Centered",
+      "notes": "Keep it small and understated; it should feel like a whisper under the headline."
+    },
+    "Section": {
+      "purpose": "Secondary content blocks (Projects/About/Freelance) that should still feel airy against the space backdrop.",
+      "paddingY": 96,
+      "header": {
+        "title": {
+          "fontFamily": "{tokens.typography.fontFamilies.display}",
+          "fontSize": 40,
+          "weight": "{tokens.typography.weights.bold}",
+          "color": "{tokens.color.semantic.text.primary}"
+        },
+        "subtitle": {
+          "fontSize": 16,
+          "color": "{tokens.color.semantic.text.secondary}"
+        }
+      }
+    },
+    "Card": {
+      "purpose": "Project previews and content groupings.",
+      "shape": {
+        "radius": "{tokens.radii.lg}",
+        "border": "1px solid {tokens.color.semantic.border.subtle}"
+      },
+      "surface": {
+        "bg": "rgba(10,15,30,0.55)",
+        "backdropBlur": "10–18px",
+        "shadow": "{tokens.elevation.soft}"
+      },
+      "spacing": {
+        "padding": 24,
+        "gap": 14
+      },
+      "states": {
+        "hover": {
+          "border": "1px solid rgba(242,245,250,0.18)",
+          "transform": "translateY(-2px)",
+          "shadow": "{tokens.elevation.glow}"
+        }
+      }
+    },
+    "Button": {
+      "principle": "Buttons should stay minimal and modern, with restrained glow. Prefer text/outline styles; use solid fills sparingly.",
+      "sizes": {
+        "sm": { "height": 36, "paddingX": 14, "fontSize": 14, "radius": 12 },
+        "md": { "height": 44, "paddingX": 18, "fontSize": 14, "radius": 12 },
+        "lg": { "height": 52, "paddingX": 22, "fontSize": 16, "radius": 14 }
+      },
+      "variants": {
+        "primary": {
+          "bg": "rgba(242,245,250,0.14)",
+          "border": "1px solid rgba(242,245,250,0.18)",
+          "text": "{tokens.color.semantic.text.primary}",
+          "hover": {
+            "bg": "rgba(242,245,250,0.18)",
+            "border": "1px solid rgba(242,245,250,0.24)"
+          }
+        },
+        "ghost": {
+          "bg": "transparent",
+          "border": "1px solid transparent",
+          "text": "rgba(242,245,250,0.78)",
+          "hover": {
+            "bg": "rgba(242,245,250,0.06)"
+          }
+        },
+        "link": {
+          "bg": "transparent",
+          "border": "none",
+          "text": "rgba(242,245,250,0.75)",
+          "hover": {
+            "text": "{tokens.color.semantic.text.primary}"
+          }
+        }
+      },
+      "states": {
+        "disabled": {
+          "opacity": 0.45,
+          "cursor": "not-allowed"
+        },
+        "loading": {
+          "spinner": "thin stroke, low contrast"
+        }
+      }
+    },
+    "Input": {
+      "principle": "Inputs should feel like glass on space—soft borders, subtle fill, clear focus ring.",
+      "shape": { "radius": "{tokens.radii.md}", "border": "1px solid {tokens.color.semantic.border.subtle}" },
+      "surface": { "bg": "rgba(10,15,30,0.45)", "backdropBlur": "10–18px" },
+      "typography": { "fontFamily": "{tokens.typography.fontFamilies.ui}", "fontSize": 14 },
+      "states": {
+        "focus": { "border": "1px solid rgba(110,168,255,0.45)", "ring": "{tokens.color.semantic.focus.ring}" },
+        "error": { "border": "1px solid rgba(255,90,122,0.55)" }
+      }
+    },
+    "Modal": {
+      "purpose": "Dialog surfaces should feel like floating glass panels over the starfield.",
+      "overlay": "rgba(0,0,0,0.55)",
+      "panel": {
+        "bg": "rgba(10,15,30,0.72)",
+        "border": "1px solid rgba(242,245,250,0.14)",
+        "radius": "{tokens.radii.lg}",
+        "shadow": "{tokens.elevation.glow}",
+        "backdropBlur": "14–22px"
+      }
+    },
+    "Tooltip": {
+      "bg": "rgba(10,15,30,0.92)",
+      "border": "1px solid rgba(242,245,250,0.14)",
+      "text": "rgba(242,245,250,0.85)",
+      "radius": "{tokens.radii.md}",
+      "padding": { "y": 8, "x": 10 }
+    },
+    "Divider": {
+      "style": "hairline gradient divider (optional)",
+      "recommendedCSS": "linear-gradient(90deg, rgba(242,245,250,0.00), rgba(242,245,250,0.10), rgba(242,245,250,0.00))"
+    }
+  },
+  "contentTone": {
+    "voice": "Confident, minimal, and human.",
+    "rules": [
+      "Prefer short, declarative headings.",
+      "Subheadlines should be slightly playful but understated.",
+      "Avoid buzzword overload; let the hero type do the heavy lifting."
+    ]
+  },
+  "accessibility": {
+    "contrast": {
+      "minimum": "WCAG AA for body text (4.5:1); allow lower contrast only for non-essential decorative text.",
+      "note": "Because the background has stars and gradients, apply a soft overlay behind text when needed to guarantee contrast."
+    },
+    "motion": {
+      "prefersReducedMotion": "Disable star twinkle/parallax; keep only static background and instant transitions."
+    },
+    "focusVisibility": "Always visible focus ring for keyboard users."
+  }
+}
+
+

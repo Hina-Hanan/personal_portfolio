@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+    <!-- App Background with Starfield -->
+    <div class="app-background">
+        <canvas id="starfield"></canvas>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="app-shell projects-shell">
+        <!-- Navigation -->
+        <nav class="top-nav">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="projects.html" class="nav-link active">PROJECTS</a>
+            <a href="#about" class="nav-link">ABOUT</a>
+        </nav>
+
+        <!-- Projects Header Section -->
+        <header class="projects-header">
+            <div class="section-label">
+                <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 2L9.5 6H14L10.5 8.5L12 13L8 10.5L4 13L5.5 8.5L2 6H6.5L8 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>FEATURES</span>
+            </div>
+            <h1 class="projects-title">Showcasing My <span class="highlight">Projects</span></h1>
+            <p class="projects-subtitle">Discover how my data science and machine learning solutions can transform businesses and drive innovation.</p>
+        </header>
+
+        <!-- Filter Buttons -->
+        <div class="projects-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="ml-projects">ML Projects</button>
+            <button class="filter-btn" data-filter="chatbots">Chat bots</button>
+            <button class="filter-btn" data-filter="business-dashboards">Business Dashboards</button>
+            <button class="filter-btn" data-filter="deep-learning">Deep learning Projects</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-container">
+            <!-- Project 1 - Main Project -->
+            <section class="project-section" data-project="1" data-category="ml-projects" data-main="true">
+                <div class="project-content">
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 4H13M3 8H13M3 12H9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>DATA SCIENCE</span>
+                        </div>
+                        <!-- Add your project URL in href attribute, e.g., href="https://your-project-url.com" -->
+                        <a href="#" class="project-title" data-project-url="">Predictive <span class="highlight">Analytics</span> Platform</a>
+                        <p class="project-description">
+                            Built a comprehensive machine learning platform that analyzes customer behavior patterns and predicts future trends with 94% accuracy. The solution integrates multiple data sources and provides real-time insights through an intuitive dashboard.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Tableau</span>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="chart-placeholder">
+                                        <div class="chart-bar" style="height: 60%"></div>
+                                        <div class="chart-bar" style="height: 85%"></div>
+                                        <div class="chart-bar" style="height: 45%"></div>
+                                        <div class="chart-bar" style="height: 95%"></div>
+                                        <div class="chart-bar" style="height: 70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 2 - Main Project -->
+            <section class="project-section" data-project="2" data-category="deep-learning" data-main="true">
+                <div class="project-content reverse">
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="neural-network">
+                                        <div class="network-layer">
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                        </div>
+                                        <div class="network-connections"></div>
+                                        <div class="network-layer">
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 2L10 6H14L11 8.5L13 13L8 10L3 13L5 8.5L2 6H6L8 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>MACHINE LEARNING</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Deep Learning <span class="highlight">Model</span> for Image Recognition</a>
+                        <p class="project-description">
+                            Developed a convolutional neural network that achieves state-of-the-art performance in image classification tasks. The model processes thousands of images per second and has been deployed in production for automated quality control systems.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 3 - Main Project -->
+            <section class="project-section" data-project="3" data-category="business-dashboards" data-main="true">
+                <div class="project-content">
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3H13V13H3V3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6 6H10M6 9H10M6 12H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>BUSINESS ANALYTICS</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Real-time <span class="highlight">Dashboard</span> for Business Intelligence</a>
+                        <p class="project-description">
+                            Created an interactive business intelligence dashboard that aggregates data from multiple sources and provides actionable insights. The dashboard has helped reduce decision-making time by 65% and improved operational efficiency across departments.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="dashboard-grid">
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 4 - Main Project -->
+            <section class="project-section" data-project="4" data-category="ml-projects" data-main="true">
+                <div class="project-content reverse">
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="data-flow">
+                                        <div class="flow-node"></div>
+                                        <div class="flow-arrow">→</div>
+                                        <div class="flow-node"></div>
+                                        <div class="flow-arrow">→</div>
+                                        <div class="flow-node"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 2V14M2 8H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="8" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>DATA PIPELINE</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Automated <span class="highlight">ETL</span> Pipeline System</a>
+                        <p class="project-description">
+                            Designed and implemented a robust ETL pipeline that processes millions of records daily. The system includes automated error handling, data validation, and monitoring capabilities, ensuring data quality and reliability for downstream analytics.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Apache Airflow</span>
+                            <span class="tech-tag">Spark</span>
+                            <span class="tech-tag">Kafka</span>
+                            <span class="tech-tag">Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 5 - Chat bot -->
+            <section class="project-section" data-project="5" data-category="chatbots">
+                <div class="project-content">
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 4H13M3 8H13M3 12H9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>CHAT BOT</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Customer Support <span class="highlight">Chatbot</span></a>
+                        <p class="project-description">
+                            Built an intelligent conversational AI chatbot that handles customer inquiries 24/7. The bot uses natural language processing to understand context and provide accurate responses, reducing response time by 90% and improving customer satisfaction scores.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Dialogflow</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="chat-interface">
+                                        <div class="chat-bubble user">Hello, I need help</div>
+                                        <div class="chat-bubble bot">Hi! How can I assist you today?</div>
+                                        <div class="chat-bubble user">Order status</div>
+                                        <div class="chat-bubble bot">I can help with that. What's your order number?</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 6 - Chat bot -->
+            <section class="project-section" data-project="6" data-category="chatbots">
+                <div class="project-content reverse">
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="chat-interface">
+                                        <div class="chat-bubble bot">Welcome! I'm your AI assistant</div>
+                                        <div class="chat-bubble user">Tell me about your services</div>
+                                        <div class="chat-bubble bot">We offer data analytics, ML solutions, and business intelligence tools.</div>
+                                        <div class="chat-bubble user">Sounds great!</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 2L10 6H14L11 8.5L13 13L8 10L3 13L5 8.5L2 6H6L8 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>AI ASSISTANT</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Intelligent <span class="highlight">Virtual Assistant</span></a>
+                        <p class="project-description">
+                            Developed a sophisticated virtual assistant powered by advanced NLP and machine learning algorithms. The assistant can understand complex queries, maintain conversation context, and integrate with multiple backend systems to provide comprehensive support.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">BERT</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">WebSocket</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 7 - Business Dashboard -->
+            <section class="project-section" data-project="7" data-category="business-dashboards">
+                <div class="project-content">
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3H13V13H3V3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6 6H10M6 9H10M6 12H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>ANALYTICS</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Sales Performance <span class="highlight">Dashboard</span></a>
+                        <p class="project-description">
+                            Created a comprehensive sales analytics dashboard that tracks KPIs, revenue trends, and team performance metrics in real-time. The dashboard provides actionable insights through interactive visualizations and automated reporting features.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Tableau</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="dashboard-grid">
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                        <div class="dashboard-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project 8 - Deep learning -->
+            <section class="project-section" data-project="8" data-category="deep-learning">
+                <div class="project-content reverse">
+                    <div class="project-visual">
+                        <div class="visual-container">
+                            <div class="visual-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="neural-network">
+                                        <div class="network-layer">
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                        </div>
+                                        <div class="network-connections"></div>
+                                        <div class="network-layer">
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                        </div>
+                                        <div class="network-connections"></div>
+                                        <div class="network-layer">
+                                            <div class="node"></div>
+                                            <div class="node"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-text">
+                        <div class="section-label">
+                            <svg class="label-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 2V14M2 8H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="8" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>DEEP LEARNING</span>
+                        </div>
+                        <a href="#" class="project-title" data-project-url="">Neural Network <span class="highlight">Architecture</span> for NLP</a>
+                        <p class="project-description">
+                            Designed and trained a transformer-based neural network architecture for natural language understanding tasks. The model achieves superior performance on sentiment analysis, text classification, and language translation benchmarks.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">Transformers</span>
+                            <span class="tech-tag">Hugging Face</span>
+                            <span class="tech-tag">GPU</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="projects.js"></script>
+</body>
+</html>
+
